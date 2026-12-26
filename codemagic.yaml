@@ -15,7 +15,7 @@ workflows:
       xcode: latest
       ios_signing:
         distribution_type: development
-        bundle_identifier: com.0xjohnny.Terminus
+        bundle_identifier: org.amber4615.mountain339
 
     scripts:
       - name: Build IPA
@@ -28,8 +28,7 @@ workflows:
             -archivePath $CM_BUILD_DIR/Terminus.xcarchive \
             CODE_SIGN_IDENTITY="Apple Development" \
             CODE_SIGN_STYLE=Automatic \
-            DEVELOPMENT_TEAM=246UXTZJ8Q \
-            -allowProvisioningUpdates
+            DEVELOPMENT_TEAM=246UXTZJ8Q
 
       - name: Export IPA
         script: |
@@ -44,7 +43,7 @@ workflows:
     publishing:
       email:
         recipients:
-          - marqeem@icloud.com
+          - your@email.com
         notify:
           success: true
           failure: true
